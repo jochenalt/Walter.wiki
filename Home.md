@@ -1,33 +1,14 @@
-# Mechanics
+Most important matter of a robot is to look good. The actuators should have human-like proportions, movements should be smooth, and – rather a matter of personal taste – I do not like humps or bulges with motors or gearboxes. All stuff should be inside the regular housing. 
 
-Most important thing of a robot is that it is good looking. The actuators have to be a human-like proportions, movements should be smooth, and – rather a matter of personal taste – I do not like humps or bulges with motors or gearboxes. All stuff should be inside the regular housing.
+After checking lots of the stuff around on youtube, I recognized that just a few DIY robots are close to what I had in mind. There's the construction by Andreas Hölldorfer (https://hackaday.io/project/3800-3d-printable-robot-arm), which got even covered recently ("Moveo"). I got lots of ideas from his construction, and there are still a couple of parts directly derived from his design.
 
-After checking lots of the stuff that is around on youtube, I recognized that just a few DIY robots are close to what I had in mind:
+Another construction called Thor is coming from Ángel Larrañaga Muro (https://hackaday.io/project/12989-thor) which has an interesting differential gearbox for the lower actuators.
 
-Andreas Hölldorfer
-(https://hackaday.io/project/3800-3d-printable-robot-arm)
+These two have a professional design, while most of the robot arms on youtube are servo based and more or less constructed the same. 
 
-Created an interesting design with belt drives, stepper motors, and encoders. I got lots of ideas from his construction.
+<img src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image006.png" width="300">
 
- 
-
-AngleLM
-(https://hackaday.io/project/12989-thor)
-
-He used an interesting differential gearbox for the lower actuators.
-
-
-I like spheres, I wanted all joints shaped like a ball accepting that this will cause trouble when it comes to space. There should be not too much cables and stuff hanging everywhere, and all actuators should look similar. This is what I had in mind:
-
-
-Figure 1‑1 Design Sketch
-
-Unfortunately, this actually made the joints really big, the picture does not really reflect this. I gave up the spheres, and went with cylinders, which made the appearance more slim.
-
-
-## Stepper or Servos, Gears or Belt Drives
-
-Most of the DIY robots are using servos, mostly for convenience, since the encoder is built-in already and they are easy to control. Thing is, when it comes to higher torque, the connection of the servo with the actuator becomes difficult, and hard to make of 3D printed material. If the servo or the flange moves just a little bit within the housing, the according play will magnify to a significant amount at the end of the actuator. The required precision to avoid this is way above hobby grade components. I guess this is why I never saw a robot with servos which movements were not bumpy.
+This is what I had in mind. Most of the DIY robots are using servos, mostly for convenience, since the encoder is built-in already and they are easy to control. Thing is, when it comes to higher torque, the connection of the servo with the actuator becomes difficult, and hard to make of 3D printed material. If the servo or the flange moves just a little bit within the housing, the according play will magnify to a significant amount at the end of the actuator. The required precision to avoid this is way above hobby grade components. I guess this is why I never saw a robot with servos which movements were not bumpy.
 
 And servos are boringly easy to use. No fun in construction. A motor with a belt drive and a separate angle sensor solves this, it provides low backlash and allows the electronics to compensate imprecise parts with the sensor placed separately from the motor. Additionally, the motor of an actuator can be placed in the previous joint, lowering the centre of gravity of each actuator.
 
@@ -35,35 +16,6 @@ When a belt drive is set, choice comes naturally to stepper motors, since an add
 # Construction
 
 Inverse kinematics, i.e. computation of joint angles out of the gripper’s position can be hard. If the design is too playful, nearly impossible complex. So, it is a good idea to ease the maths by having the upper three axes joining in one point. Later in chapter 6 we will see that with that limitation kinematics becomes possible without having a mathematician at hand (still not easy, but feasible)
-
-The base and its magnetic angle sensor is shown here. The according magnet will be mounted right above the ic on the sensor breakout:
-
-
-Figure 2‑1 Hip ball bearing with sensor
-
-The outer side of the ball bearing is mounted on a belt pulley. Since all cables of the robot will come down to the base, we need a cable protection preventing that the sensor and its magnet is disturbed by all the cables. The cable protection is the small circle in the middle.
-
-
-Figure 2‑2 Hip's belt pulley
-
-On top of the belt pulley, a big cylinder will hold the biggest motor driving the shoulder. The motor compartment can be seen above the cable protection:
-
-
-Figure 2‑3 Motor compartment of shoulder
-
-The complete base is shown here including the hip motor and the pulley:
-
-
-Figure 2‑4 Base on wodden platform
-
-On top of the base, a countershaft with two belt discs provide the necessary gear reduction of 1:20 reducing the required torque of 10Nm.
-
-
-Figure 2‑5 Countershaft of shoulder
-
-With a torque like that, a proper shaft-to-collar connection is necessary.
-
-I use a feather key for those heavy-load connections, although it requires a lot of filing to make the notch in the belt pulley. The notch in the joint is easily done with a milling machine. Connections in the higher actuators with no big load are done with simple grub screws
 
 # Architecture
 
