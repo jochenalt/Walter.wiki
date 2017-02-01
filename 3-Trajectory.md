@@ -17,4 +17,4 @@ This approach is rather arbitrary, but results in a smooth and non-oscillating c
 
 Now the curve looks fine, but simply following that curve is not enough to make a smooth movement. We need a speed profile that avoids jerky movements.
 
-Continue reading with [Kinematics](https://github.com/jochenalt/Walter/wiki/4-Kinematics).
+Continue reading with [Kinematics](https://github.com/jochenalt/Walter/wiki/5-Kinematics).
