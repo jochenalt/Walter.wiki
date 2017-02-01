@@ -209,4 +209,4 @@ In the end, we get eight solutions by combining the possible pose configurations
 
 The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
 
-Continue reading with [Moving](https://github.com/jochenalt/Walter/wiki/6-Moving).
+Continue reading with [Moving](https://github.com/jochenalt/Walter/wiki/Moving).
