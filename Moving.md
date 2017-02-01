@@ -4,11 +4,11 @@ Additionally, we need to control a feedback loop to ensure that the to-be angle 
 
 All this is done in Walters Cortex, a board based on an 32-bit ARM microcontroller (Teensy 3.5) that receives interpolated trajectory points at 10Hz, and runs a closed loop for the stepper motors at 100Hz. Furthermore, it takes care that no bumpy movements happen by limiting angle, speed, and acceleration.
 
-<img width="400px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image103.png"/>		
+<img width="400px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image103.png"/>		
 
 The software runs on the basis of the Arduino library. This is a legacy, since I started with an 8-bit ATmega controller before I upgraded to an Arm processor (This happened when I realized, that controlling 5 steppers and encoders eats up much more computing power than I thought).
 
-<img align="center" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image104.png"/>		
+<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image104.png"/>		
 
 The lower part of the layout contains a separate power supply for the servos, the steppers and mC. The mC gets 5V by a standard integrated voltage regulator (7805), the two servos are driven by a 7809 voltage regulator providing 2A (two HerkuleX servos required 1A at most). Additionally, there are two relays for a proper start-up procedure switching the 240W power supply for the steppers and the power supply for the servos. This has been necessary to avoid impulses to the motors inducing annoying ticks when power is switched on.  So, after booting the Trajectory Board and switching on the Cortex Board, all steppers are disabled, then the steppers power supply is turned on, then the servos power supply is switched on. By that procedure, no ticks are happening during starting up.
 
@@ -16,13 +16,13 @@ On the top there is the Arm Cortex M4 controller receiving points to move to and
 
 In the end, I made one board for the power supply providing 24V 10A for the steppers, 5V 4A for the ODroid and the ARM controller, and 9V 2A for Herkulex Servos. Servo’s and Stepper’s power supply are turned on by a relay controlled by the teensy that orchestrates the startup and teardown procedure. The second board on the right has almost no more than the Teensy controller and many sockets.
 
-<img width="700px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image105.png"/>		
+<img width="700px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image105.png"/>		
 
 The left part is providing power for uC & Servos, the right part is the ARM M4 controller
 
 Putting all together looks like this:
 
-<img  src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image106.jpg"/>		
+<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image106.jpg"/>		
 
 This is my desk with 5 Pibot drivers, a Teensy 3.5 (on the left bottom side)  and the power supply PCB on the right.
  
@@ -36,15 +36,15 @@ This idea was bad. AccelStepper provides the method move(targetposition) that ac
 
 The solution that finally worked was to compute the acceleration that is required in one sample of 10ms, and set this acceleration explicitly for the next sample:
 
-<img  src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image107.png"/>		
+<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image107.png"/>		
 
 v<sub>encoder</sub>, is the speed that is necessary to compensate the difference between encoder angle and to-be angle. It can be approximated by
 
-<img src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image108.png"/>		
+<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image108.png"/>		
    
 Unfortunately, setting the acceleration requires a square root for computing the time until the next step (as done internally in AccelStepper)
 
-<img src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image109.png"/>		
+<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image109.png"/>		
 
 This equation was the reason to decommission the previously used 8-bit Atmega and go to a 32-bit ARM processor with FPU which provides the square root computation in hardware.
 
