@@ -17,3 +17,8 @@ The steppers are driven by retail stepper drivers (PiBot Stepper Driver) around 
 The controller board is fed by the trajectory board, which is an Odroid XU4 board with a 2GHz octa core.
 
 The trajectory controller board is encapsulated by a webserver exposing the current movement and accepting commands like new trajectories.
+
+
+Continue reading with [Construction](https://github.com/jochenalt/Walter/wiki/3-Construction).
+
+
