@@ -19,6 +19,6 @@ The controller board is fed by the trajectory board, which is an Odroid XU4 boar
 The trajectory controller board is encapsulated by a webserver exposing the current movement and accepting commands like new trajectories.
 
 
-Continue reading with [Construction](https://github.com/jochenalt/Walter/wiki/2-Construction).
+Continue reading with [Construction](https://github.com/jochenalt/Walter/wiki/Construction).
 
 
