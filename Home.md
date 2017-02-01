@@ -1,4 +1,4 @@
-Welcome to the Walter wiki!<img align="right" width="100px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image002.jpg" >
+<img align="right" width="100px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image002.jpg" >
 
 Most important matter of a robot is to look good. The actuators should have human-like proportions, movements should be smooth, and – rather a matter of personal taste – I do not like humps or bulges with motors or gearboxes. All stuff should be inside the regular housing. 
 
