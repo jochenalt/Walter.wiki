@@ -10,3 +10,5 @@ Due to space limitations, it seems to be appropriate to use a servo for the grip
 
 <img align="left" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/cad-gripper.png" >
 
+Continue reading with [Construction](https://github.com/jochenalt/Walter/wiki/3-Speed-Profile).
+
