@@ -77,3 +77,4 @@ void stepperLoop () {
 }
 </pre>
 
+Continue reading with [Bill of Material](https://github.com/jochenalt/Walter/wiki/7-Bill-of-Material).
