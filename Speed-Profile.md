@@ -33,4 +33,4 @@ This holds true for a trapezoid profile only, since to model a full trajectory t
 Having a nice trajectory with a smooth speed profile, we need to convert the absolute coordinates into angles of the joints. This is done by inverse kinematics described in the following chapter.
 
 
-Continue reading with [Trajectory](https://github.com/jochenalt/Walter/wiki/3-Trajectory).
+Continue reading with [Trajectory](https://github.com/jochenalt/Walter/wiki/Trajectory).
