@@ -16,5 +16,5 @@ And servos are boringly easy to use. No fun in construction. A motor with a belt
 
 When a belt drive is set, choice comes naturally to stepper motors, since an additional gearbox is not necessary anymore, torque is high and the belts should compensate the vibrations coming from the stepping nature of these motors.
 
-Continue reading with [Architecture](https://github.com/jochenalt/Walter/wiki/1-Architecture).
+Continue reading with [Architecture](https://github.com/jochenalt/Walter/wiki/Architecture).
 
