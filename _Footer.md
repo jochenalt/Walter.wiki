@@ -1,1 +1,0 @@
-Continue reading with [Construction](https://github.com/jochenalt/Walter/wiki/2-Construction)
