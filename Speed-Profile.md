@@ -1,30 +1,30 @@
 Purpose of speed profiles is to avoid jerky movements by having a smooth acceleration and decelaration. The classical approach is to use trapezoidal speed profiles like this:
 
-<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image017.png"/>
-<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image018.png"/>
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image017.png"/>
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image018.png"/>
 
 This trapezoid speed profile results in a constant (maximum) acceleration, then continuing with no acceleration, and a constant deceleration until zero speed is reached. To get the position on a curve, speed is integrated over time.
 
 Despite of the corners in the speed profile, the position profile looks smooth. Still, how is a profile like that computed? Having a constant acceleration *a*, start speed vstart, an end speed vend, the distance d (length of the Bezier curve) and the desired duration of the complete profile *t<sub>g</sub>*, we need to compute the time *t<sub>0</sub>* and *t<sub>1</sub>* which is the duration of the starting acceleration and final deceleration. The full distance is given by
 
-<img src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image019.png" >
+<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image019.png" >
 
 The duration and speed of the plateau is given by 
 
-<img align="left" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image020.png"/>
-<img align="center" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image021.png"/>
+<img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image020.png"/>
+<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image021.png"/>
 
 Rearranging these equations to get *t<sub>0</sub>* ends up in
 
-<img src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image023.png"/>
+<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image023.png"/>
 
 with
 
-<img  src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image025.png"/>
+<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image025.png"/>
 	
-Finally, with the equation<img align="center" src=":https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image020.png|Distance Computation"/> we get
+Finally, with the equation<img align="center" src=":https://github.com/jochenalt/Walter/blob/master/docs/images/image020.png|Distance Computation"/> we get
 
-<img align="center" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image026.png"/>
+<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image026.png"/>
 	
 With the equation above on computing *d* we get *t<sub>g</sub>*.
 
