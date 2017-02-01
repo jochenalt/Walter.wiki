@@ -8,7 +8,7 @@ Content
 
 [Speed Profile](https://github.com/jochenalt/Walter/wiki/Speed-Profile) *How does the robot accelerate smoothly?*
 
-[Trajectory](https://github.com/jochenalt/Walter/wiki/Speed-Profile) *How are trajectories computed?*
+[Trajectory](https://github.com/jochenalt/Walter/wiki/Trajectory) *How are trajectories computed?*
 
 [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) *(Tough Reading)How does the robot compute its angles?*
 
