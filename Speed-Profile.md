@@ -7,24 +7,24 @@ This trapezoid speed profile results in a constant (maximum) acceleration, then 
 
 Despite of the corners in the speed profile, the position profile looks smooth. Still, how is a profile like that computed? Having a constant acceleration *a*, start speed vstart, an end speed vend, the distance d (length of the Bezier curve) and the desired duration of the complete profile *t<sub>g</sub>*, we need to compute the time *t<sub>0</sub>* and *t<sub>1</sub>* which is the duration of the starting acceleration and final deceleration. The full distance is given by
 
-<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image019.png" >
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image019.png" >
 
 The duration and speed of the plateau is given by 
 
-<img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image020.png"/>
-<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image021.png"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image020.png"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image021.png"/>
 
 Rearranging these equations to get *t<sub>0</sub>* ends up in
 
-<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image023.png"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image023.png"/>
 
 with
 
-<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image025.png"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image025.png"/>
 	
 Finally, with the equation<img align="center" src=":https://github.com/jochenalt/Walter/blob/master/docs/images/image020.png|Distance Computation"/> we get
 
-<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image026.png"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image026.png"/>
 	
 With the equation above on computing *d* we get *t<sub>g</sub>*.
 
