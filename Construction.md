@@ -8,5 +8,5 @@ Due to space limitations, it seems to be appropriate to use a servo for the grip
 
 <img width="500px" src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/cad-gripper.png" >
 
-Continue reading with [Speed Profile](https://github.com/jochenalt/Walter/wiki/3-Speed-Profile).
+Continue reading with [Speed Profile](https://github.com/jochenalt/Walter/wiki/Speed-Profile).
 
