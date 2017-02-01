@@ -31,3 +31,6 @@ With the equation above on computing *d* we get *t<sub>g</sub>*.
 This holds true for a trapezoid profile only, since to model a full trajectory that consist of single movements we also need profiles that represent a ramp or stairways, depending on the constrains in terms of duration, distance, and start/end speed. This ended up in quite a lot of code treating all the different cases
 
 Having a nice trajectory with a smooth speed profile, we need to convert the absolute coordinates into angles of the joints. This is done by inverse kinematics described in the following chapter.
+
+
+Continue reading with [Trajectory](https://github.com/jochenalt/Walter/wiki/3-Trajectory).
