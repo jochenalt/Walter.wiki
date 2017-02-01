@@ -24,8 +24,7 @@ Putting all together looks like this:
 
 <img  src="https://github.com/jochenalt/Walter/blob/master/doc/images/wiki/image106.jpg"/>		
 
-This is my desk with 5 Pibot drivers, a Teensy 3.5 (on the left bottom side)  and a power supply PCB
-Keeping the desk tidy and having a professional cable management is essential.
+This is my desk with 5 Pibot drivers, a Teensy 3.5 (on the left bottom side)  and the power supply PCB on the right.
  
 ## Servos and Steppers 
 
