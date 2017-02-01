@@ -16,3 +16,4 @@ Content
 
 [Bill Of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material) *What do you need to built Walter?*
 
+[Gallery](https://github.com/jochenalt/Walter/wiki/Gallery) *Gallery*
