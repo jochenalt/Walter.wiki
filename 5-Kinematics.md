@@ -207,6 +207,6 @@ We are free to choose *θ<sub>3</sub>* and take the bot’s current angle *θ<su
  
 In the end, we get eight solutions by combining the possible pose configurations of  *θ<sub>0</sub>*(forward/backward), *θ<sub>1</sub>* and *θ<sub>2</sub>*(triangle flip), and θ<sub>4</sub>(hand orientation turn).
 
-The “right” solution is chosen by taking the one that differs the least from the current bot’s joint angles.
+The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
 
 Continue reading with [Moving](https://github.com/jochenalt/Walter/wiki/6-Moving).
