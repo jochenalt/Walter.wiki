@@ -15,3 +15,5 @@ This is what I had in mind. Most of the DIY robots are using servos, mostly for 
 And servos are boringly easy to use. No fun in construction. A motor with a belt drive and a separate angle sensor solves this, it provides low backlash and allows the electronics to compensate imprecise parts with the sensor placed separately from the motor. Additionally, the motor of an actuator can be placed in the previous joint, lowering the centre of gravity of each actuator.
 
 When a belt drive is set, choice comes naturally to stepper motors, since an additional gearbox is not necessary anymore, torque is high and the belts should compensate the vibrations coming from the stepping nature of these motors.
+
+Continue reading with [Architecture](https://github.com/jochenalt/Walter/wiki/2-Architecture).
