@@ -14,5 +14,11 @@ The wrist is also designed with the same servo. A small flange connects the wris
 
 <img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-wrist.png" >
 
+## Forearm
+
+The forearm is more complex, the wrist ist driven with a belt drive and a stepper motor with an gear ratio of 1:4. The belt drive is hold tight with a spanner. At the other side of the wrist, the magnetic encoder is located. All cables are meeting in the space at the bottom of the forearm, and going down through the hole of the disk.
+
+<img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-forearm.png" >
+
 Continue reading with [Speed Profile](https://github.com/jochenalt/Walter/wiki/Speed-Profile).
 
