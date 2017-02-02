@@ -17,20 +17,20 @@ The picture shows the used coordinate systems in the default position of the bot
 
 So, the Denavit Hardenberg parameters are:
 
-| Joint      | a[°] | a[mm]            | d[mm]         |
-|----------  | -----| ---------------- | ------------- |
-| Hip        | -90° | 0                | d<sub>0</sub> |
-| Upperarm   | 0    | a<sub>1</sub>    | 0             |
-| Forearm    | -90° | 0                | 0             |
-| Elbow      | 90°  | 0                | d<sub>3</sub> |
-| Wrist      | -90° | 0                | 0             |
-| Hand       | 0    | 0                | d<sub>5</sub> |
+| Joint      | a[°] | a[mm]            | d[mm]           |
+|----------  | -----| ---------------- | --------------- |
+| Hip        | *-90°*| *0*              | *d<sub>0</sub>* |
+| Upperarm   | *0*   | *a<sub>1</sub>*  | *0*             |
+| Forearm    | *-90°* | *0*              | *0*             |
+| Elbow      | *90°*  | *0*              | *d<sub>3</sub>* |
+| Wrist      | *-90°* | *0*              | *0*             |
+| Hand       | *0*  | *0*              | *d<sub>5</sub>* |
 
 The general definition of a Denavit Hardenberg (DH) transformation is
 
-<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image029.png"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image029.png"/>
 
-which is a homogeneous matrix with two rotations (x,z) and two translations (x,z).
+which is a homogeneous matrix with two rotations *(x,z)* and two translations *(x,z)*.
 
 Combined with the DH parameters, the following DH matrixes define the transformation from one joint to its successor:
 
@@ -64,18 +64,17 @@ The orientation in terms of roll/nick/yaw of the tool centre point can be derive
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image043.png"/>  
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image044.png"/>  
 
-Due to singularities, we need to consider <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image045.png"/>
-and use
+For <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image045.png"/> we have a singularity (*atan2* never becomes this), but wikipedia has a solution for that as well
 	
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image046.png"/>
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image047.png"/>
 
-instead. if <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image048.png"/> we get
+if <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image048.png"/> we get
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image046.png"/>
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image049.png"/>
 
-Note: Unfortunately, the gripper’s coordinate system is not appropriate for human interaction, since the default position as illustrated in the <img align="center" src=":https://github.com/jochenalt/Walter/blob/master/docs/images/image027.png|Coordinate Systems"/> not nick/roll/yaw=(0,0,0). So, in the Trajectory Visualizer it is handy to rotate the gripper matrix such that the default position becomes . The according rotation matrix represents a rotation of -90° along x,y, and z, done by the rotation matrix
+Note: Unfortunately, the gripper’s coordinate system is not appropriate for human interaction, since the default position as illustrated in the <img align="center" src=":https://github.com/jochenalt/Walter/blob/master/docs/images/image027.png|Coordinate Systems"/> not nick/roll/yaw=(0,0,0). So, in the Trajectory Visualizer it is handy to rotate the gripper matrix such that the default position becomes . The according rotation matrix represents a rotation of -90° along *x*,*y*, and *z*, done by the rotation matrix
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image051.png"/>
 
@@ -84,7 +83,7 @@ In the following equations, this is not considered, since it is for convenience 
 ## Inverse Kinematics 
 Inverse kinematics denotes the computation of all joint angles out of the tool-centre-point’s position and orientation. In general it is hard to give non-numeric solution, in this case it is possible since the upper three joint angles point to one point, the so-called wrist centre point.
 
-We know the TCP’s position and orientation in terms of roll, nick, yaw (γ,β,α).
+We know the TCP’s position and orientation in terms of roll, nick, yaw, abbreviated by *γ*, *β*,and *α*.
 
 <img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image053.png"/>
 
@@ -93,7 +92,7 @@ We know the TCP’s position and orientation in terms of roll, nick, yaw (γ,β,
 First, we need to compute the wrist-centre-point out the tool-centre-point. This is possible by taking the TCP and moving it back along the TCP’s orientation by the hand length. For doing so, we need the transformation matrix from the base to the last joint <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> 
 which we can derive out of the TCP’s position and orientation.
 
-To build the transformation matrix <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> we need the rotation matrix defining the orientation of the TCP. This is given by multiplying the rotation matrixes for all axis (γ,β,α) which gives <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image056.png"/>.
+To build the transformation matrix <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> we need the rotation matrix defining the orientation of the TCP. This is given by multiplying the rotation matrixes for all axis (*γ*, *β*, *α*) which gives <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image056.png"/>.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image057.png"/>
 
@@ -101,7 +100,7 @@ Now we can denote the transformation matrix of the TCP
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image058.png"/>
 
-From the TCP’s perspective, WCP is just translated by d<sub>5</sub>
+From the TCP’s perspective, WCP is just translated by *d<sub>5</sub>*
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image059.png"/>
 
@@ -111,7 +110,7 @@ Furthermore, <img align="center" src="https://github.com/jochenalt/Walter/blob/m
 
 in world coordinates.
 
-Having a top view on the robot shows how to compute the first angle:
+Having a top view on the robot shows how to compute the first angle *θ<sub>0</sub>*:
 
 <div align="center"><img width="600px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image062.png"/></div>
 
@@ -121,7 +120,7 @@ Actually, this angle exists in two variants: if the bot looks backwards, another
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image065.png"/>
 
-Thanks to the design having a wrist-centre-point where the axes of the three upper actuators intersect, the next two angles can be computed by a triangle:
+Thanks to the design having a wrist-centre-point where the axes of the three upper actuators intersect, the next two angles can be computed by a triangle denoted in orange:
 
 <div align="center"><img align="center" width="400px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image027.png"/></div>
 
@@ -129,7 +128,7 @@ Again, there are two solutions representing, one configuration corresponds with 
 
 <div align="center"><img width="600px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image069.png"/></div>
 
-a and b is given by the length of the actuators a<sub>1</sub> und d<sub>3</sub>. So, cosine sentence yields the angles α and γ.
+*a* and *b* is given by the length of the actuators *a<sub>1</sub>* und *d<sub>3</sub>*. So, cosine sentence yields the angles *α* and *γ*.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image072.png"/>
 
@@ -140,7 +139,7 @@ Finally, we get
 <img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image074.png"/>
 <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image075.png"/>	
 
-and – as second solution -
+and the second solution 
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="left" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image076.png"/>
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image077.png"/>	
@@ -189,7 +188,7 @@ again having two solutions depending on *θ<sub>4</sub>*. Same is done on *θ<su
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image094.png"/>		
 
 
-If *θ<sub>4</sub>=0*, we have an infinite number of solutions θ<sub>3</sub> and θ<sub>5</sub> (gimbal lock). In that case, we consider  <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image095.png"/> :		
+If *θ<sub>4</sub>=0*, we have an infinite number of solutions *θ<sub>3</sub>* and *θ<sub>5</sub>* (gimbal lock). In that case, we consider  <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image095.png"/> :		
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image096.png"/>.		
 
@@ -205,7 +204,7 @@ We are free to choose *θ<sub>3</sub>* and take the bot’s current angle *θ<su
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image101.png"/>		
  
-In the end, we get eight solutions by combining the possible pose configurations of  *θ<sub>0</sub>*(forward/backward), *θ<sub>1</sub>* and *θ<sub>2</sub>*(triangle flip), and θ<sub>4</sub>(hand orientation turn).
+In the end, we get eight solutions by combining the possible pose configurations of  *θ<sub>0</sub>*(forward/backward), *θ<sub>1</sub>* and *θ<sub>2</sub>*(triangle flip), and *θ<sub>4</sub>*(hand orientation turn).
 
 The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
 
