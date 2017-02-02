@@ -8,5 +8,11 @@ Due to space limitations, it seems to be appropriate to use a servo for the grip
 
 <img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-gripper.png" >
 
+## Wrist
+
+The wrist is also designed with the same servo. A small flange connects the wrist with the two halves of the gripper housing, the hole in it is for the cable of the gripper servo. Worth to mention is that the bearings of the wrist have a diffent size, since the servo looks through the inner hole of the bigger bearing. On the other side, in the middle of the smaller bearing there is the hole for the magnet used by the magnetic encoder of the forearm. The cable of both servos (gripper and wrist) is going through the wrist underneath the servo.
+
+<img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-wrist.png" >
+
 Continue reading with [Speed Profile](https://github.com/jochenalt/Walter/wiki/Speed-Profile).
 
