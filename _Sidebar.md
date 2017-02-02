@@ -2,8 +2,6 @@ Content
 
 [Home](https://github.com/jochenalt/Walter/wiki) *Who is Walter?*
 
-[Architecture](https://github.com/jochenalt/Walter/wiki/Architecture) *What components are involved*
-
 [Construction](https://github.com/jochenalt/Walter/wiki/Construction) *What is the construction done?*
 
 [Speed Profile](https://github.com/jochenalt/Walter/wiki/Speed-Profile) *How does the robot accelerate smoothly?*
