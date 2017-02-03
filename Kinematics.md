@@ -92,7 +92,7 @@ Input of inverse kinematics is the TCP’s position and orientation in terms of 
 First, we need to compute the wrist-centre-point out the tool-centre-point. This is possible by taking the TCP and moving it back along the TCP’s orientation by the hand length. For doing so, we need the transformation matrix from the base to the last joint <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> 
 which we can derive out of the TCP’s position and orientation.
 
-To build the transformation matrix <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> we need the rotation matrix defining the orientation of the TCP. This is given by multiplying the rotation matrixes for all axis (*γ*, *β*, *α*) which gives <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image056.png"/> [[rotation matrix out of Euler Angles](http://kos.informatik.uni-osnabrueck.de/download/diplom/node26.html)].
+To build the transformation matrix <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> we need the rotation matrix defining the orientation of the TCP. This is given by multiplying the rotation matrixes for all axis (*γ*, *β*, *α*) which gives <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image056.png"/> (see also *[computation of rotation matrix out of Euler Angles](http://kos.informatik.uni-osnabrueck.de/download/diplom/node26.html)*).
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image057.png"/>
 
@@ -128,7 +128,7 @@ Again, there are two solutions representing, one configuration corresponds with 
 
 <div align="center"><img width="600px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image069.png"/></div>
 
-*a* and *b* is given by the length of the actuators *a<sub>1</sub>* und *d<sub>3</sub>*. So, cosine sentence yields the angles *α* and *γ*.
+*a* and *b* is given by the length of the actuators *a<sub>1</sub>* und *d<sub>3</sub>*. So, with cosine law we get the angles *α* and *γ*.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image072.png"/>
 
@@ -158,7 +158,7 @@ Besides the annoying multiplication <img align="center" src="https://github.com/
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image081.png"/>	
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> - and therefore the rotation part <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image040.png"/> - is already known resp. can be obtained out of the given angles *θ<sub>0</sub>*, *θ<sub>1</sub>*, *θ<sub>2</sub>* by
+<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image036.png"/> - and therefore the rotation part <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image040.png"/> - is already known resp. can be obtained out of the given angles *θ<sub>0</sub>*, *θ<sub>1</sub>*, *θ<sub>2</sub>* by
 	
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image086.png"/>	
 
