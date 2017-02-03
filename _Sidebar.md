@@ -12,6 +12,6 @@ Content
 
 [Moving](https://github.com/jochenalt/Walter/wiki/Moving) *How does Walter move?*
 
-[Bill Of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material) *What do you need to built Walter?*
+[Bill Of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material) *What was necessary to build walter?*
 
 [Gallery](https://github.com/jochenalt/Walter/wiki/Gallery) *Selfies*
