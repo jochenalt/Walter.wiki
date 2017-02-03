@@ -198,7 +198,7 @@ Since we know the trigonometric addition theorem from school
 
 we get
 
-<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image098.png"/>		
+&nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image098.png"/>		
 
 We are free to choose *θ<sub>3</sub>* and take the bot’s current angle *θ<sub>3</sub>* to not move unnecessarily.
 
