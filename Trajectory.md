@@ -16,3 +16,6 @@ The support point *B’* is computed by taking point *A*, mirroring it at *B* (*
 This approach is rather arbitrary, but results in a smooth and non-oscillating curve.
 
 Now the curve looks fine, but simply following that curve is not enough to make a smooth movement. We need a speed profile that avoids jerky movements.
+
+
+Continue reading with [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics).
