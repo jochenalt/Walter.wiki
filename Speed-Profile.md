@@ -22,7 +22,7 @@ with
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image025.png"/>
 	
-Finally, with the equation<img align="center" src=":https://github.com/jochenalt/Walter/blob/master/docs/images/image020.png|Distance Computation"/> we get
+Finally, with the equation above we get
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image026.png"/>
 	
