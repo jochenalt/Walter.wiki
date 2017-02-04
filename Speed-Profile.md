@@ -1,7 +1,7 @@
 Purpose of speed profiles is to avoid jerky movements by having a smooth acceleration and decelaration. The classical approach is to use trapezoidal speed profiles like this:
 
-<img align="left" width="450px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image017.png"/>
-<img width="450px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image018.png"/>
+<img align="left" width="420px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image017.png"/>
+<img width="420px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image018.png"/>
 
 This trapezoid speed profile results in a constant (maximum) acceleration, then continuing with no acceleration, and a constant deceleration until zero speed is reached. To get the position on a curve, speed is integrated over time.
 
