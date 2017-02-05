@@ -5,15 +5,15 @@ Inverse kinematics, i.e. computation of joint angles out of the gripper’s posi
 Before starting the design of the construction it is necessary to calculate the torque in all actuators in order to select the steppers and gear ratios properly. In principle, this is simple: The gripper should be able to manipulate 500gr, the forarm has a length of 400mm and the upperarm a length of 350mm, assuming a certain weight per actuator the law of the lever allows to compute the torque of each motor. Tricky part is, that depending on the stepper you choose, the weight of an actuator changes.  In the end I did that computation with excel, and came to these torques 
 and gear ratios, which are used to select the stepper dimensions.
 
-| Actuator | ActuatorTorque   | Gear Ratio | Min Stepper Torque | Stepper Size       |
-|--------- |------------------| ---------- | ------------------ | ------------------ |
-| Wrist    | 0.6 Nm           |  1:4       | 0.18 Nm            | NEMA 23	57x57x56 |
-| Elbow    | 0.6 Nm           |  1:7       | 0.11 Nm            | NEMA 24	60x60x87 |
-| Forearm  | 11 Nm            |  1:14      | 0.8 Nm             | NEMA 24	60x60x57 |
-| Upperarm | 34 Nm            |  1:18      | 1.8 Nm             | NEMA 17	42x42x25 |
-| Hip      | 8 Nm             |  1:9       | 0.9 Nm             | NEMA 17	42x42x39 |
+| Actuator | ActuatorTorque   | Gear Ratio | Min Stepper Torque | Stepper Size     | Act. Stepper Torque | 
+|--------- |------------------| ---------- | ------------------ | ---------------- | ------------------- |
+| Wrist    | 0.6 Nm           |  1:4       | 0.18 Nm            | NEMA 17 42x42x39 | 0.4Nm               |
+| Elbow    | 0.6 Nm           |  1:7       | 0.11 Nm            | NEMA 17 42x42x25 | 0.17Nm               |
+| Forearm  | 11 Nm            |  1:14      | 0.8 Nm             | NEMA 24 60x60x57 | 1.9Nm               |
+| Upperarm | 34 Nm            |  1:18      | 1.8 Nm             | NEMA 24 60x60x87 | 3 Nm                |
+| Hip      | 8 Nm             |  1:9       | 0.9 Nm             | NEMA 23 57x57x56 | 1.2 Nm              |
 
-The steppers are placed in the previous actuator of the moved actuator in order to move the centre of gravity away from the biggest lever. So, the three big and heavy steppers actually do not move when the arm goes up or down.
+The steppers are placed in the previous actuator of the moved actuator in order to move the centre of gravity away from the biggest lever. So, the three  heavy steppers actually do not move when the arm goes up or down.
 
 ## Gripper
 
