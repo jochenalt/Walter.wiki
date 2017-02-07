@@ -61,7 +61,7 @@ Finally, the hip stepper is what makes the housing of the shoulder look like an 
 
 ## Housing
 
-The housing of the shoulder is not only to hide the hip stepper, but also to stabilize the shoulder by having lots of small bearing on the top edge.
+The housing of the shoulder is not only to hide the hip stepper, but also to stabilize the shoulder by having lots of small bearings on the top edge supporting the shoulder.
 
 <img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-housing.png" >
 
