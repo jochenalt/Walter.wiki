@@ -15,6 +15,13 @@ and gear ratios, which are used to select the stepper dimensions.
 
 The steppers are placed in the previous actuator of the moved actuator in order to move the centre of gravity away from the biggest lever. So, the three  heavy steppers actually do not move when the arm goes up or down.
 
+## Design Patterns
+
+When working with these torques, shaft-hub joints need to be really stable. While the small steppers have the pulley connecte with grub screws, this would not work for the big ones. Although a lot of filing is involved, I went with feather keys for the middle shaft of gearboxes and the connection between stepper motor and timing pulley.
+
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-shaft-hub-joint.png" >
+
+
 ## Gripper
 
 Due to space limitations, it seems to be appropriate to use a servo for the gripper. I used a standard principle where one lever is driven, in the other lever repeats the same movement by a gear wheel. The servo is hidden in a small box, it is a HerkuleX Robot Servo with 0.12 Nm.
@@ -49,7 +56,7 @@ The upperarm contains a strong stepper with 1.9Nm and a two-staged gear with a r
 
 The shoulder contains the strongest stepper moving the upperarm with approx. 3 Nm. A gear ratio of 1:18 could deliver 50Nm, but this number is rather theoretical, since 3D-printed parts would not survive this. But, this allows to reduce the current and use intense micro-stepping improving the movement.
 
-On the left flange, there is a segment-shaped cable channel below the location of the magnetic encoder. The right flange has a big hole to make room for the stepper's backside. This is hidden by a lid that rotates with the upperarm, which gives a nice technical touch. Inside the middle block between the flanges, there is a shaft with two drive pulleys for the two-staged gearbox, same construction as in the upperarm.
+On the ## left flange, there is a segment-shaped cable channel below the location of the magnetic encoder. The right flange has a big hole to make room for the stepper's backside. This is hidden by a lid that rotates with the upperarm, which gives a nice technical touch. Inside the middle block between the flanges, there is a shaft with two drive pulleys for the two-staged gearbox, same construction as in the upperarm.
 
 <img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-shoulder.png" >
 
