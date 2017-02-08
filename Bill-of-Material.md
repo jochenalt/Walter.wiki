@@ -1,7 +1,7 @@
 Main components:
 	
-|           |    | What | From |
-------------|--- |------|------|
+|                   |   | What                                              | From         |
+|-------------------|---|---------------------------------------------------|--------------|
 |3D Print           | 1| 3D printer (ABS)                                   | Zortrax M200 |
 |                   |  | Petroleum, Acetone                                 | Local Dealer |
 |Electronics        | 5| Stepper Driver, TB 6600, 4A current                | www.pibot.com, Pibot Stepper Driver 2.2 | 
