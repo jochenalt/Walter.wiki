@@ -17,8 +17,8 @@ This approach is rather arbitrary, but results in a smooth and non-oscillating c
 
 Now the curve looks fine, but simply following that curve is not enough to make a smooth movement. We need a speed profile that avoids jerky movements. This is done by speed profiles. The classical approach is to use trapezoidal speed profiles like this:
 
-<img align="left" width="350px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image017.png"/>
-<img width="350px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image018.png"/>
+<img align="left" width="320px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image017.png"/>
+<img width="320px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image018.png"/>
 
 This trapezoid speed profile results in a constant (maximum) acceleration, then continuing with no acceleration, and a constant deceleration until zero speed is reached. To get the position on a curve, speed is integrated over time.
 
