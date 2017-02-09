@@ -53,6 +53,6 @@ All this is done while planning a trajectory, so that is a task done upfront. At
 
 <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/planner-screenshot.png"/>
 
-This UI provides forward and inverse kinematics (explained in the next chapter), allows to define a trajectory by defining support points (indicated by big green balls). After having assigned some parameters to the trajectory like speed or duration the trajectory is compiled, i.e. the bezier curves and speed profiles are computed (indicated by small green balls). This trajectory can be send to Walter to be executed by its Cortex.
+This UI provides forward and inverse kinematics (explained in [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics)), allows to define a trajectory by defining support points (indicated by big green balls). After having assigned some parameters like speed or duration the trajectory is compiled, i.e. the bezier curves and speed profiles are computed (indicated by small green balls). This trajectory can be send to Walter to be executed by its Cortex.
 
 Continue reading with [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics).
