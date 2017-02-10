@@ -13,7 +13,10 @@ The picture illustrates a trajectory defined by *A*, *B*, *C*, and *D*. We want 
 
 The support point *B’* is computed by taking point *A*, mirroring it at *B* (*A’*), and moving along the angle bisector of *A’* *B* *C* by a 3<sup>rd</sup> of the length of *BC*, *C’* is computed in an analogous manner.
 
-This approach is rather arbitrary, but results in a smooth and non-oscillating curve.
+This approach is rather arbitrary, but results in a smooth and non-oscillating curve. On the left, we see a linear trajectory, on the right the same curve as bezier curve.
+
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/linear interpolated curve.gif"/>
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/bezier curve.gif"/>
 
 Now the curve looks fine, but simply following that curve is not enough to make a smooth movement. We need a speed profile that avoids jerky movements. This is done by speed profiles. The classical approach is to use trapezoidal speed profiles like this:
 
@@ -45,9 +48,15 @@ Finally, with the equation above we get
 	
 With the equation above on computing *d* we get *t<sub>g</sub>*.
 
-This holds true for a trapezoid profile only, since to model a full trajectory that consist of single movements we also need profiles that represent a ramp or stairways, depending on the constrains in terms of duration, distance, and start/end speed. This ended up in quite a lot of code treating all the different cases
+This holds true for a trapezoid profile only, since to model a full trajectory that consist of single movements we also need profiles that represent a ramp or stairways, depending on the constrains in terms of duration, distance, and start/end speed. This ended up in quite a lot of code treating all the different cases. On the right, the effect of a speed profle is illustrated compared to the same trajectory without speed profile.
 
-Having a nice trajectory with a smooth speed profile, we need to convert the absolute coordinates into angles of the joints. This is done by inverse kinematics described in the following chapter.
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/without speed profile.gif"/>
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/with speed profile.gif"/>
+
+
+
+
+Now we have a nice trajectory with a smooth speed profile, but do not yet know how to compute the angles of the joints. is done by inverse kinematics described in the following chapter.
 
 All this is done while planning a trajectory, so that is a task done upfront. At runtime, the trajectory is fully compiled and contains bezier curves and speed profiles already. The according UI where trajectories are planned looks like this:
 
