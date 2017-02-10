@@ -17,14 +17,13 @@ The steppers are placed in the previous actuator of the moved actuator in order 
 
 ## Design Patterns
 
-When working with these torques, shaft-hub joints need to be really stable. While the small steppers have the pulley connecte with grub screws, this would not work for the big ones. Although a lot of filing is involved, I went with feather keys for the middle shaft of gearboxes and the connection between stepper motor and timing pulley.
+With this amount of torque, a shaft-hub joints need to be really stable. While the small steppers have the pulley connected with grub screws, the big ones need something different. Although a lot of filing is involved, I went with feather keys for the middle shaft of gearboxes and the connection between stepper motor and timing pulley.
 
 <img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-shaft-hub-joint.png" >
 
-
 ## Gripper
 
-Due to space limitations, it seems to be appropriate to use a servo for the gripper. I used a standard principle where one lever is driven, in the other lever repeats the same movement by a gear wheel. The servo is hidden in a small box, it is a HerkuleX Robot Servo with 0.12 Nm.
+Due to space limitations, it seems to be appropriate to use a servo for the gripper. I used a standard design principle where one lever is driven, and the other lever mirrors the movement by a gear wheel. The servo is hidden in a small box, it is a HerkuleX Robot Servo with 0.12 Nm.
 
 <img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-gripper.png" >
 
