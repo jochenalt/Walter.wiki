@@ -15,8 +15,10 @@ The support point *B’* is computed by taking point *A*, mirroring it at *B* (*
 
 This approach is rather arbitrary, but results in a smooth and non-oscillating curve. On the left, we see a linear trajectory, on the right the same curve as bezier curve.
 
-<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/linear interpolated curve.gif"/>
-<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/bezier curve.gif"/>
+
+
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/linear interpolated curve.gif"/>
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/bezier curve.gif"/>
 
 Now the curve looks fine, but simply following that curve is not enough to make a smooth movement. We need a speed profile that avoids jerky movements. This is done by speed profiles. The classical approach is to use trapezoidal speed profiles like this:
 
@@ -50,8 +52,8 @@ With the equation above on computing *d* we get *t<sub>g</sub>*.
 
 This holds true for a trapezoid profile only, since to model a full trajectory that consist of single movements we also need profiles that represent a ramp or stairways, depending on the constrains in terms of duration, distance, and start/end speed. This ended up in quite a lot of code treating all the different cases. On the right, the effect of a speed profle is illustrated compared to the same trajectory without speed profile.
 
-<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/without speed profile.gif"/>
-<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/with speed profile.gif"/>
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/without speed profile.gif"/>
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/with speed profile.gif"/>
 
 
 
