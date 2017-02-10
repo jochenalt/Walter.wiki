@@ -55,12 +55,7 @@ This holds true for a trapezoid profile only, since to model a full trajectory t
 On the right, the effect of a speed profle is illustrated compared to the same trajectory without speed profile. The effect is not spectacular, but can be detected when watching the edges: the movement stops slowly and accelerates when it continues
 
 <img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/without speed profile.gif"/>
-<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/with speed profile.gif"/>
-
-
-
-
-Now we have a nice trajectory with a smooth speed profile, but do not yet know how to compute the angles of the joints. is done by inverse kinematics described in the following chapter.
+<img width="310px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/with speed profile.gif"/>
 
 All this is done while planning a trajectory, so that is a task done upfront. At runtime, the trajectory is fully compiled and contains bezier curves and speed profiles already. The according UI where trajectories are planned looks like this:
 
@@ -68,4 +63,4 @@ All this is done while planning a trajectory, so that is a task done upfront. At
 
 This UI provides forward and inverse kinematics (explained in [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics)), allows to define a trajectory by defining support points (indicated by big green balls). After having assigned some parameters like speed or duration the trajectory is compiled, i.e. the bezier curves and speed profiles are computed (indicated by small green balls). This trajectory can be send to Walter to be executed by its Cortex.
 
-Continue reading with [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics).
+Now we have a nice trajectory with a smooth speed profile, but do not yet know how to compute the angles of the joints. This is explained in [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics).
