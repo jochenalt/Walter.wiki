@@ -71,5 +71,5 @@ The housing of the shoulder is not only to hide the hip stepper, but also to sta
 
 <img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-housing.png" >
 
-Continue reading with [Speed Profile](https://github.com/jochenalt/Walter/wiki/Speed-Profile).
+Continue reading with [Speed Profile](https://github.com/jochenalt/Walter/wiki/Trajectory).
 
