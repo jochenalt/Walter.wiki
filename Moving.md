@@ -12,13 +12,13 @@ The software runs on the basis of the Arduino library. This is a legacy, since I
 
 The lower part of the layout contains a separate power supply for the servos, the steppers and mC. The mC gets 5V by a standard integrated voltage regulator (7805), the two servos are driven by a 7809 voltage regulator providing 2A (two HerkuleX servos required 1A at most). Additionally, there are two relays for a proper start-up procedure switching the 240W power supply for the steppers and the power supply for the servos. This has been necessary to avoid impulses to the motors inducing annoying ticks when power is switched on.  So, after booting the Trajectory Board and switching on the Cortex Board, all steppers are disabled, then the steppers power supply is turned on, then the servos power supply is switched on. By that procedure, no ticks are happening during starting up.
 
-On the top there is the Arm Cortex M4 controller receiving points to move to and controlling everything low level in a synchronous manner. As usual, tricky part was to provide a stable power supply for all components. I struggled a lot with pikes induced by the strong steppers, AS5048 rotary sensors that are very sensitive to voltage, and UARTs with not exact baud rates.
+On the top there is the Arm Cortex M4 controller receiving points to move to and controlling everything low level in a synchronous manner. As usual, tricky part was to provide a stable power supply for all components. I struggled a lot with pikes induced by the strong steppers; AS5048 rotary sensors are very sensitive to voltage.
 
 In the end, I made one board for the power supply providing 24V 10A for the steppers, 5V 4A for the ODroid and the ARM controller, and 9V 2A for Herkulex Servos. Servo’s and Stepper’s power supply are turned on by a relay controlled by the teensy that orchestrates the startup and teardown procedure. The second board on the right has almost no more than the Teensy controller and many sockets.
 
 <img width="700px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image105.png"/>		
 
-The left part is providing power for uC & Servos, the right part is the ARM M4 controller
+The left part is providing power for &mu;C & Servos, the right part is the ARM M4 controller
 
 Putting all together looks like this:
 
