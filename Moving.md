@@ -42,7 +42,7 @@ The solution that finally worked was to compute the acceleration that is require
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image107.png"/>		
 
-*v<sub>encoder</sub>*, is the speed that is necessary to compensate the difference between encoder angle and to-be angle. It can be approximated by
+*v<sub>encoder</sub>* is the speed that is necessary to compensate lost steps. It can be approximated by
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image108.png"/>		
    
