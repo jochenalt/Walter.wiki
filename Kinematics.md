@@ -208,4 +208,4 @@ In the end, we get eight solutions by combining the possible pose configurations
 
 The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
 
-Continue reading with [Software & Hardware](https://github.com/jochenalt/Walter/wiki/Software-&-Hardware).
+Continue reading with [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex).
