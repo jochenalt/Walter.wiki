@@ -8,7 +8,7 @@ Content
 
 [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) *(Tough Reading)How does the robot compute its angles?*
 
-[Moving](https://github.com/jochenalt/Walter/wiki/Moving) *How does Walter move?*
+[Software-&-Hardware](https://github.com/jochenalt/Walter/wiki/Software-&-Hardware) *How does Walter move?*
 
 [Bill Of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material) *What was necessary to build walter?*
 
