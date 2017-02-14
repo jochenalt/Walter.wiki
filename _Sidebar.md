@@ -6,9 +6,9 @@ Content
 
 [Trajectory](https://github.com/jochenalt/Walter/wiki/Trajectory) *How are trajectories computed?*
 
-[Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) *(Tough Reading)How does the robot compute its angles?*
+[Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) *(Tough Reading) How does the robot compute its angles?*
 
-[Cortex](https://github.com/jochenalt/Walter/wiki/Software-&-Hardware) *low-level electronics*
+[Cortex](https://github.com/jochenalt/Walter/wiki/Cortex) *low-level electronics*
 
 [Bill Of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material) *What was necessary to build walter?*
 
