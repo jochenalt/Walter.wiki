@@ -6,8 +6,6 @@ After checking lots of the stuff around on youtube, I recognized that just a few
 
 Another construction called [Thor](https://hackaday.io/project/12989-thor) is coming from Ángel Larrañaga Muro which has an interesting differential gearbox for the lower actuators.
 
-IMHO these two have the most professional design in the DIY area, while most of the servo-based robot arms are more or less constructed the same. 
-
 <img align="left" width="30%" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/logo-animated.gif" >
 
 This is what I had in mind. Most of the DIY robots are using servos, mostly for convenience, since the encoder is built-in already and they are easy to control. Thing is, when it comes to higher torque, the connection of the servo with the actuator becomes difficult, and hard to make of 3D printed material. If the servo or the flange moves just a little bit within the housing, the according play will magnify to a significant amount at the end of the actuator. The required precision to avoid this is way above hobby grade components. 
