@@ -6,7 +6,7 @@ After checking lots of the stuff around on youtube, I recognized that just a few
 
 Another construction called [Thor](https://hackaday.io/project/12989-thor) is coming from Ángel Larrañaga Muro which has an interesting differential gearbox for the lower actuators.
 
-These two have the quite the most professional design, while most of the robot arms on youtube are servo based and more or less constructed the same. 
+IMHO these two have the most professional design in the DIY area, while most of the servo-based robot arms are more or less constructed the same. 
 
 <img align="left" width="30%" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/logo-animated.gif" >
 
