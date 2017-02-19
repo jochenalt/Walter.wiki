@@ -1,7 +1,7 @@
 The control cabinet holds the power supply, and all electronics. Here we see the cabinet in its natural environment, accompanied by a japanese flower arrangement.
 
 <img width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125046.jpg" >
-
+<br>
 <img align="left" width="240px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125144.jpg" >
 <img align="right" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/WP_20170122_00_55_52_Pro.jpg" >
 
