@@ -11,6 +11,7 @@ I tried to give it a GDR-vintage-style, mostly by having these great round panel
 <img align="left" width="240px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125144.jpg" >
 <img align="right" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/WP_20170122_00_55_52_Pro.jpg" >
 
-All sockets are on its left side, biggest socket is for the cable containing lines for the steppers, encoders and servos. On top there are two USB ports, one for the Odroid XU4 (in case Wifi is not working) and one for the Teensy (Cortex). Power supplies and scuffolds for electronics are fixed on the backside. On the right all electronics besides two PCBs (the Cortex and its power supply) can be seen. 
-These are placed on top of the five stepper drivers. On top of the box the nice emergency stop button is placed.
+All sockets are on its left side of the wooden box, biggest socket is for the fat 28-pin cable containing lines for the steppers, encoders and servos. Above there are two USB ports, one for the serial interface of the Odroid XU4, which is handy if Wifi is not working, and one for the Teensy (Walter's Cortex). Power supplies are fixed on the backside with screws, the scuffold for electronics is glued to the back side. The picture on the right shows the tidy version of the inners with power supplies and stepper drivers only. When the other PCBs are added and all the cabeling is done, you better close the box. 
+
+On top of the box a nice emergency stop button is placed.
 <img align="left" width="240px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125201.jpg" >
