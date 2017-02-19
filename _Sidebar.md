@@ -10,6 +10,8 @@ Content
 
 [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex) *low-level electronics*
 
+[Assembly](https://github.com/jochenalt/Walter/wiki/Assembly) *Frankenstein* 
+
 [Control Cabinet](https://github.com/jochenalt/Walter/wiki/Control Cabinet) *Housing of electronics* 
 
 [Bill Of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material) *What was necessary to build walter?*
