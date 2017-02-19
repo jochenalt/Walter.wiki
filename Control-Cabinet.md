@@ -1,7 +1,13 @@
-The control cabinet holds the power supply, and all electronics. Here we see the cabinet in its natural environment, accompanied by a japanese flower arrangement.
 
 <img width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125046.jpg" >
-<br>
+
+The control cabinet holds all electronics. Here we see it in its natural environment, accompanied by a japanese flower arrangement. The inners is a scaffold for the power supply, the stepper drivers the two self-made PCBs.
+
+<img align="left" width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-cabinet 1.png" >
+<img width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-cabinet 2.png" >
+
+I tried to give it a GDR-vintage-style, mostly by having these great round panel meters (I got via ebay from China) and a panel of mostly useless lamps. 
+
 <img align="left" width="240px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125144.jpg" >
 <img align="right" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/WP_20170122_00_55_52_Pro.jpg" >
 
