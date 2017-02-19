@@ -3,5 +3,5 @@ Assembly has to start from the top, not for mechanical reasons, but due to the c
 The gripper has bearings in all moving parts 
 
 <img align="left" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_105428.jpg" >
-<img align="left" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_111144_cr.png" >
-<img align="left" width="400px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_152759.png" >
+<img align="left" width="170px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_111144_cr.png" >
+<img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_152759.png" >
