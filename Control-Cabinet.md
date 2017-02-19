@@ -1,7 +1,7 @@
 
 <img width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_125046.jpg" >
 
-The control cabinet holds all electronics. Here we see it in its natural environment, accompanied by a japanese flower arrangement. The inners is a scaffold for the power supply, the stepper drivers the two self-made PCBs.
+Here we see the control cabinet in its natural environment, accompanied by a japanese flower arrangement. The inners is a scaffold for the power supply, the stepper drivers, and some smaller PCBs.
 
 <img align="left" width="330px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-cabinet 1.png" >
 <img width="330px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-cabinet 2.png" >
