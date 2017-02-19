@@ -39,7 +39,7 @@ The gripper has bearings in all moving parts. The left gearwheel has the servo b
 <img align="left" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_152759.png" >
 The servo's cable is going through the servo housing into the flange where the wrist will be placed.
 
-I'm still not really happy with the gripper. Although it works fine, the bulge underneath is ugly. Still I did not found a solution that is more compact than a standard servo (smaller servos do not have enough torque).
+I'm still not really happy with the gripper. Although it works fine, the bulge underneath is ugly. Still I did not found a solution that is more compact than a standard servo (smaller servos do not have enough torque). Unfortunately, the space below the gripper is already occupied by the servo turning the wrist.
 
 ## Wrist
 
