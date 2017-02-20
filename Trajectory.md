@@ -57,7 +57,7 @@ On the right, the effect of a speed profle is illustrated compared to the same t
 <img align="left" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/without speed profile.gif"/>
 <img width="310px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/with speed profile.gif"/>
 
-All this is done while planning a trajectory, so that is a task done upfront. At runtime, the trajectory is fully compiled and contains bezier curves and speed profiles already. The according UI where trajectories are planned looks like this:
+All this is done while planning a trajectory, so that is a task done upfront. At runtime, the trajectory is fully compiled and contains bezier curves and speed profiles already. The according UI where trajectories are planned looks like this (source code is [WalterPlanner](https://github.com/jochenalt/Walter/blob/master/code/WalterPlanner))
 
 <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/planner-screenshot.png"/>
 
