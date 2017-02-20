@@ -6,7 +6,7 @@ This is the list of main components. Besides that, a lot of incidentals (screws 
 |                   |   | Petroleum, Acetone                                 | Local Dealer |
 |Electronics        | 5 | Stepper Driver, TB 6600, 4A current                | Pibot Stepper Driver 2.2, www.pibot.com | 
 |                   | 1 | Walters Cortex: ARM M4                             | Teensy 3.5, www.pjrc.com |
-|                   | 1 | Walters Cerebellum: ARM A15, 2.0Ghz , running Linux| www.hardkernel, Odroid XU4 |
+|                   | 1 | Walters Cerebellum: ARM A15, 2.0Ghz , running Linux| Odroid XU4, www.hardkernel.com |
 |                   | 5 | Magnetic Encoder                                   | AMS AS5048B, www.digikey.com |
 |                   | 1 | Power supply for steppers 24V, 10A                 | S-250-24, www.omc-stepperonline.com |
 |                   | 1 | Power supply for electronics and servos 12V1A/5V5A | Meanwell RD35A |
