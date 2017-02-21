@@ -26,5 +26,12 @@ Welcome to Walters **Gallery**!
 </a></td>
         <td width="25%">Elbow gearbox<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png">
 </a></td>
+<tr valign="top">
+        <td width="25%">Upperarm <br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/upperarm1.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/upperarm1.png">
+</a></td>
+        <td width="25%">Upperarm<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/upperarm1.png"><img width="100" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/upperarm2.png">
+</a></td>
+        <td width="25%">Upperarm<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/upperarm3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/upperarm3.png">
+</a></td>
    </tr>
 </table>
