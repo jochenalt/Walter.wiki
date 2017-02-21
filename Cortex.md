@@ -83,6 +83,6 @@ void stepperLoop () {
 	accel.move(distanceToNextSample);            // move n steps
 }
 </pre>
-Source code is in [WalterCortex](https://github.com/jochenalt/Walter/tree/master/code/BotCortex).
+Source code is in [WalterCortex](https://github.com/jochenalt/Walter/tree/master/code/BotCortex), control loop above can be found in [GearedStepperDriver](https://github.com/jochenalt/Walter/blob/master/code/BotCortex/GearedStepperDrive.cpp).
 
 Continue reading with [Control Cabinet](https://github.com/jochenalt/Walter/wiki/Control Cabinet).
