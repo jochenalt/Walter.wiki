@@ -208,4 +208,6 @@ In the end, we get eight solutions by combining the possible pose configurations
 
 The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
 
+All this is implemented in [Kinematics.cpp](https://github.com/jochenalt/Walter/blob/master/code/WalterKinematics/src/Kinematics.cpp).
+
 Continue reading with [Webserver](https://github.com/jochenalt/Walter/wiki/Webserver).
