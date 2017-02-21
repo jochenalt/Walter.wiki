@@ -18,6 +18,13 @@ Welcome to Walters **Gallery**!
 </a></td>
         <td width="25%">Forearm outside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 3.png">
 </a></td>
-
+   </tr>
+   <tr valign="top">
+        <td width="25%">Forearm rotary encoder<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png">
+</a></td>
+        <td width="25%">Forearm inside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png"><img width="100" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow2.png">
+</a></td>
+        <td width="25%">Forearm outside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png">
+</a></td>
    </tr>
 </table>
