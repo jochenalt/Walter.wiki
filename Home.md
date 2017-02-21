@@ -20,7 +20,7 @@ In general, the information flow looks like this:
 
 We have the following components:
 * [Trajectory Planner](https://github.com/jochenalt/Walter/wiki/Trajectory)
-The visualizer is mainly the UI-based tool to plan trajectories by defining singular points. When a trajectory is planned, it is transfered to the
+This is a UI for planning trajectories. All animated gifs in this wiki are made with it. Trajectories are planned by defining single support. After planning is done, the trajectory is transfered to the
 
 * [Trajectory Execution](https://github.com/jochenalt/Walter/wiki/Webserver). This component consists of a webserver that runs trajectories by interpolating Bézier curves betweeen support points, computing the inverse [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) per pose and sends the resulting series of angles to the 
 
