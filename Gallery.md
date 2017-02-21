@@ -1,5 +1,7 @@
 Welcome to Walters **Gallery**!
 
+<img align="center" width="1000px" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/total.jpg" >
+
 <table>
     <tr valign="top">
         <td width="25%">Gripper<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/gripper1.jpg"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/gripper1.jpg"></a></td>
