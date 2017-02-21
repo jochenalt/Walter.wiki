@@ -11,5 +11,13 @@ Welcome to Walters **Gallery**!
         <td width="25%">Gripper/Wrist<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/gripperwrist2.jpg"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/gripperwrist2.jpg">
         <td width="25%">Wrist<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/wrist1.jpg"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/wrist1.jpg">
 </a></td>
+   </tr><tr valign="top">
+        <td width="25%">Forearm rotary encoder<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 1.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 1.png">
+</a></td>
+        <td width="25%">Forearm inside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 2.png"><img width="100" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 2.png">
+</a></td>
+        <td width="25%">Forearm outside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/forearm 3.png">
+</a></td>
+
    </tr>
 </table>
