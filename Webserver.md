@@ -9,4 +9,5 @@ This webpage is done with [Webix](http://webix.com), a small JS-Framework:
 
 <img width="1000" align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/website.png" >
 
+Continue reading with [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex) where actuators are controlled.
 
