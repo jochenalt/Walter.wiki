@@ -85,4 +85,4 @@ void stepperLoop () {
 </pre>
 Source code is in [WalterCortex](https://github.com/jochenalt/Walter/tree/master/code/BotCortex).
 
-Continue reading with [Bill of Material](https://github.com/jochenalt/Walter/wiki/Bill-of-Material).
+Continue reading with [Control Cabinet](https://github.com/jochenalt/Walter/wiki/Control Cabinet).
