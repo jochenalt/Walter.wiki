@@ -1,4 +1,4 @@
-Trajectory Execution is done in a webserver that accepts a trajectory from the [Trajectory Planner](https://github.com/jochenalt/Walter/wiki/Trajectory). The sent trajectory is *compiled* already, i.e. all intermediate points with a sample rate of 20Hz have been computed, speed profile is applied and inverse [kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) has been precomputed.
+Trajectory Execution is done in a webserver that accepts a trajectory from the [Trajectory Planner](https://github.com/jochenalt/Walter/wiki/Trajectory). The sent trajectory is *compiled* already, i.e. all intermediate points with a sample rate of 10Hz have been computed, speed profile is applied and inverse [kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) has been precomputed.
 
 So, the webservers receives a long list of interpolated poses including all actuator angles and all the timing information.
 The webserver has the simple job of running the trajectors by sending the interpolated points with the correct timing to the [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex). It is implemented with [Mongoose](https://www.cesanta.com). 
