@@ -19,12 +19,12 @@ In general, the information flow looks like this:
 <img width="600px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image013.png"/>
 
 We have the following components:
-* [Trajectory Planner](https://github.com/jochenalt/Walter/wiki/Trajectory)
+* [Trajectory Planner](https://github.com/jochenalt/Walter/wiki/Trajectory) ([source code](https://github.com/jochenalt/Walter/tree/master/code/WalterPlanner))
 This is a UI for planning trajectories. All animated gifs in this wiki are made with it. Trajectories are planned by defining single support. After planning is done, the trajectory is transfered to the
 
-* [Trajectory Execution](https://github.com/jochenalt/Walter/wiki/Webserver). This component consists of a webserver that runs trajectories by interpolating Bézier curves betweeen support points, computing the inverse [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) per pose and sends the resulting series of angles to the 
+* [Trajectory Execution](https://github.com/jochenalt/Walter/wiki/Webserver) ([source code](https://github.com/jochenalt/Walter/tree/master/code/WalterServer)). This component consists of a webserver that runs trajectories by interpolating Bézier curves betweeen support points, computing the inverse [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) per pose and sends the resulting series of angles to the 
 
-* [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex). This low level component takes interpolated poses and controls the actuators accordingly by applying control algorithms ([PID controller](https://en.wikipedia.org/wiki/PID_controller)). Servos are controlled directly by the cortex controller board  via a serial interface. Steppers do not have an internal feedback loop, so we need rotary encoders detecting the absolute angle of the joint and allowing to implement feedback controllers.
+* [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex) ([source code](https://github.com/jochenalt/Walter/tree/master/code/BotCortex)). This low level component takes interpolated poses and controls the actuators accordingly by applying control algorithms ([PID controller](https://en.wikipedia.org/wiki/PID_controller)). Servos are controlled directly by the cortex controller board  via a serial interface. Steppers do not have an internal feedback loop, so we need rotary encoders detecting the absolute angle of the joint and allowing to implement feedback controllers.
 <img align="center" width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image014.png"/>
 
 On the mechanical side, we have two actuators driven by a servo (mainly due to space restrictions) and four actuators driven by a stepper/rotary encoder combination. Details are shown in [Construction](https://github.com/jochenalt/Walter/wiki/Construction).
