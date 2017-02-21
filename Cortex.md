@@ -24,7 +24,7 @@ Putting all together looks like this:
 
 <img  src="https://github.com/jochenalt/Walter/blob/master/docs/images/image106.jpg"/>		
 
-This is my desk with 5 Pibot drivers, a Teensy 3.5 (on the left bottom side)  and the power supply PCB on the right.
+This is my desk with 5 Pibot drivers, a Teensy 3.5 (on the left bottom side)  and the power supply PCB on the right. The wooden board is the backside of the [control cabinet](https://github.com/jochenalt/Walter/wiki/Control Cabinet)
 
 ## Sensors
 
