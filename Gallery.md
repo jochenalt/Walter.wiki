@@ -20,11 +20,11 @@ Welcome to Walters **Gallery**!
 </a></td>
    </tr>
    <tr valign="top">
-        <td width="25%">Elbow rotary encoder<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png">
+        <td width="25%">Elbow flange with magnet for encoder<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png">
 </a></td>
         <td width="25%">Elbow inside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow1.png"><img width="100" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow2.png">
 </a></td>
-        <td width="25%">Elbow outside<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png">
+        <td width="25%">Elbow gearbox<br><a href="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png"><img width="133" src="https://github.com/jochenalt/Walter/blob/master/docs/galery/elbow3.png">
 </a></td>
    </tr>
 </table>
