@@ -17,14 +17,14 @@ The picture shows the used coordinate systems in the default position of the bot
 
 So, the Denavit Hardenberg parameters are:
 
-| Joint      | a[°] | a[mm]            | d[mm]           |
-|----------  | -----| ---------------- | --------------- |
+| Joint      | a[°]  | a[mm]            | d[mm]           |
+|----------  | ------| ---------------- | --------------- |
 | Hip        | *-90°*| *0*              | *d<sub>0</sub>* |
 | Upperarm   | *0*   | *a<sub>1</sub>*  | *0*             |
-| Forearm    | *-90°* | *0*              | *0*             |
-| Elbow      | *90°*  | *0*              | *d<sub>3</sub>* |
-| Wrist      | *-90°* | *0*              | *0*             |
-| Hand       | *0*  | *0*              | *d<sub>5</sub>* |
+| Forearm    | *-90°*| *0*              | *0*             |
+| Elbow      | *90°* | *0*              | *d<sub>3</sub>* |
+| Wrist      | *-90°*| *0*              | *0*             |
+| Hand       | *0*   | *0*              | *d<sub>5</sub>* |
 
 The general definition of a Denavit Hardenberg (DH) transformation is
 
@@ -153,8 +153,7 @@ we get
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image079.png"/>	
 
-
-Besides the annoying multiplication <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image080.png"/> we only need to consider the rotation part of the homogenous matrixes, translation is no more relevant.
+To ease the annoying multiplication <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image080.png"/> we only need to consider the rotation part of the homogenous matrixes, translation is no more relevant.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image081.png"/>	
 
@@ -162,11 +161,11 @@ Besides the annoying multiplication <img align="center" src="https://github.com/
 	
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image086.png"/>	
 
-By equalizing the previous two equations we get the required angles. First angle that seems to be easily computable is *θ<sub>4</sub>*:
+By equalizing the previous two definitions of <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image088.png"/>  we get a bunch of equations for the required angles, but inside hard to solve trigonometic stuff. But: We do not need to solve all of them, just the simplest ones that give an angle. We are lucky,  *θ<sub>4</sub>* fulfills that:
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image088.png"/>	
 
-having two solutions
+gives two solutions
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image089.png"/>	
 
@@ -200,7 +199,7 @@ we get
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image098.png"/>		
 
-We are free to choose *θ<sub>3</sub>* and take the bot’s current angle *θ<sub>3</sub>* to not move unnecessarily.
+We are free to choose *θ<sub>3</sub>* and arbitrarily select the bot’s current angle *θ<sub>3</sub>*, such that this one will not move in that specific case.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jochenalt/Walter/blob/master/docs/images/image101.png"/>		
  
