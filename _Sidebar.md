@@ -8,6 +8,8 @@ Content
 
 [Kinematics](https://github.com/jochenalt/Walter/wiki/Kinematics) *(Tough Reading) How does the robot compute its angles?*
 
+[Webserver](https://github.com/jochenalt/Walter/wiki/Webserver) *How are trajectories run?*
+
 [Cortex](https://github.com/jochenalt/Walter/wiki/Cortex) *low-level electronics*
 
 [Control Cabinet](https://github.com/jochenalt/Walter/wiki/Control Cabinet) *Housing of electronics* 
