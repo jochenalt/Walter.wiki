@@ -14,11 +14,11 @@ And servos are boringly easy to use. No fun in construction. A motor with a belt
 
 When a belt drive is set, choice comes naturally to stepper motors, since an additional gearbox is not necessary anymore, torque is high and the belts should compensate the vibrations coming from the stepping nature of these motors.
 
-In general, the information flow looks like this:
+Software is not easy. Most robot maker stop as soon as the first limp moves, what makes these robots look diy. Making the full stack up to trajectory planning means4 months when you have weekends only. Some was really difficult(inverse kinematics) others mostly trial and error ( construction). This is the full stack:
 
 <img width="600px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image013.png"/>
 
-We have the following components:
+We have:
 * [Trajectory Planner](https://github.com/jochenalt/Walter/wiki/Trajectory) ([source code](https://github.com/jochenalt/Walter/tree/master/code/WalterPlanner))
 This is a UI for planning trajectories. All animated gifs in this wiki are made with it. Trajectories are planned by defining single support. After planning is done, the trajectory is transfered to the
 
