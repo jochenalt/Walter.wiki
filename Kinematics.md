@@ -154,7 +154,7 @@ we get
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image079.png"/>	
 
 
-Besides the annoying multiplication <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image080.png"/> we only need to consider the rotation part of the homogenous matrixes, translation is no more relevant.
+To ease the annoying multiplication <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image080.png"/> we only need to consider the rotation part of the homogenous matrixes, translation is no more relevant, since the orientation alone defines the three upper angles. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image081.png"/>	
 
@@ -162,7 +162,7 @@ Besides the annoying multiplication <img align="center" src="https://github.com/
 	
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image086.png"/>	
 
-By equalizing the previous two equations we get the required angles. First angle that seems to be easily computable is *θ<sub>4</sub>*:
+By equalizing the previous two equations we get a bunch of equations defining the upper angles, still these equations are hard to solve, due to the complex combination of trignometric functions. But, there are some equations which are simpler and can be solved for an angle. First angle that seems to be easily computable is *θ<sub>4</sub>*:
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image088.png"/>	
 
