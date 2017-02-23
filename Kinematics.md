@@ -213,16 +213,18 @@ The selection algorithm is quite simple:
 1. consider only mechanically valid solutions, i.e. omit those that violate mechanical boundaries.
 2. Compute an angle-wise "*distance*" to the current position and take the solution with the least distance, i.e. take the solution with the least movement.
 
-The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like turning for 180° happen. Another consequence is, that if you want to change the configuration, e.g. from elbow down to elbow up, the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
+The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like a turn of 180° happens. Another consequence is, that if you want to change the configuration, e.g. from elbow down to elbow up, the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
 
-<img align="center" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configuration.png"/>
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configurations.png"/>
 
 First possibility to change configuration is to have a non-linear movement that interpolates angle-wise resulting in a weired movement that would be really dangerous in a real world:
-<img align="center" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
 
-In real world you would rather go to a position where you can safely move the critical actuator (mostly the shoulder). This is not less expansing, but more controlled:
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
 
-<img align="center" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singualrity configuration change.gif">
+So, you rather introduce an intermediate pose where you can safely move the critical actuator (mostly the shoulder). This is not less expansing, but more controlled:
+
+<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singularity configuration change.gif">
+
 
 Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell.
 
