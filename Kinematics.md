@@ -215,7 +215,8 @@ The selection algorithm is quite simple:
 
 2. Compute an angle-wise "*distance*" to the current position and take the solution with the least distance, i.e. take the solution with the least movement.
 
-The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like a turn of 180° happens. 
+The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like a turn of 180° happens. All this is implemented in [Kinematics.cpp](https://github.com/jochenalt/Walter/blob/master/code/WalterKinematics/src/Kinematics.cpp).
+
 
 Speaking of configurations: if you want to change the configuration of the bot, e.g. from elbow down to elbow up which includes turning the base by 180° the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
 
@@ -232,6 +233,5 @@ So, you rather introduce an intermediate pose where you can safely move the crit
 
 Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell.
 
-All this is implemented in [Kinematics.cpp](https://github.com/jochenalt/Walter/blob/master/code/WalterKinematics/src/Kinematics.cpp).
 
 Continue reading with [Webserver](https://github.com/jochenalt/Walter/wiki/Webserver).
