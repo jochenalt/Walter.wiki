@@ -220,15 +220,15 @@ The latter has the consequence that the pose will try to remain in one configura
 
 Speaking of configurations: if you want to change the configuration of the bot, e.g. from elbow down to elbow up which includes turning the base by 180° the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
 
-<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configurations.png"/>
+<img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configurations.png"/>
 
 First possibility to change configuration is to have a non-linear movement that interpolates angle-wise resulting in a weired movement that would be really dangerous in a real world:
 
-<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
+<img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
 
 So, you rather introduce an intermediate pose where you can safely move the critical actuator (mostly the shoulder). This is not less expansing, but more controlled:
 
-<img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singularity configuration change.gif">
+<img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singularity configuration change.gif">
 
 
 Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell. One reason is the way how we compute *θ<sub>4</sub>=0*, and a numerical reason that singularities are kind of a black hole, the closer you get, the more you are sucked into imprecisions of floating numbers since you approach poles of the underlying functions.
