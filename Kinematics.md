@@ -231,7 +231,6 @@ So, you rather introduce an intermediate pose where you can safely move the crit
 <img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singularity configuration change.gif">
 
 
-Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell.
-
+Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell. One reason is the way how we compute *θ<sub>4</sub>=0*, and a numerical reason that singularities are kind of a black hole, the closer you get, the more you are sucked into imprecisions of floating numbers since you approach poles.
 
 Continue reading with [Webserver](https://github.com/jochenalt/Walter/wiki/Webserver).
