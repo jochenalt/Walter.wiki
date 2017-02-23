@@ -153,7 +153,7 @@ we get
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image079.png"/>	
 
-To ease the annoying multiplication <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image080.png"/> we only need to consider the rotation part of the homogenous matrixes, translation is no more relevant.
+To ease the annoying multiplication <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image080.png"/> we only need to consider the rotation part of the homogenous matrixes, translation is no more relevant, since the orientation alone defines the three upper angles. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image081.png"/>	
 
@@ -161,7 +161,7 @@ To ease the annoying multiplication <img align="center" src="https://github.com/
 	
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image086.png"/>	
 
-By equalizing the previous two definitions of <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image088.png"/>  we get a bunch of equations for the required angles, but inside hard to solve trigonometic stuff. But: We do not need to solve all of them, just the simplest ones that give an angle. We are lucky,  *θ<sub>4</sub>* fulfills that:
+By equalizing the previous two equations we get a bunch of equations defining the upper angles, still these equations are hard to solve, due to the complex combination of trignometric functions. But, there are some equations which are simpler and can be solved for an angle. First angle that seems to be easily computable is *θ<sub>4</sub>*:
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image088.png"/>	
 
@@ -205,8 +205,31 @@ We are free to choose *θ<sub>3</sub>* and arbitrarily select the bot’s curren
  
 In the end, we get eight solutions by combining the possible pose configurations of  *θ<sub>0</sub>*(forward/backward), *θ<sub>1</sub>* and *θ<sub>2</sub>*(triangle flip), and *θ<sub>4</sub>*(hand orientation turn).
 
-The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
+The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles. 
+What is with all the other equations from <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image040.png"/>? We could use them to invalidate some of the four solutions, but still there will remain a list of solutions we need to choose from. So, it does not really make sense to take this route.
 
-All this is implemented in [Kinematics.cpp](https://github.com/jochenalt/Walter/blob/master/code/WalterKinematics/src/Kinematics.cpp).
+The selection algorithm is quite simple:
+
+1. consider only mechanically valid solutions, i.e. omit those that violate mechanical boundaries.
+
+2. Compute an angle-wise "*distance*" to the current position and take the solution with the least distance, i.e. take the solution with the least movement.
+
+The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like a turn of 180° happens. All this is implemented in [Kinematics.cpp](https://github.com/jochenalt/Walter/blob/master/code/WalterKinematics/src/Kinematics.cpp).
+
+
+Speaking of configurations: if you want to change the configuration of the bot, e.g. from elbow down to elbow up which includes turning the base by 180° the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
+
+<img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configurations.png"/>
+
+First possibility to change configuration is to have a non-linear movement that interpolates angle-wise resulting in a weired movement that would be really dangerous in a real world:
+
+<img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
+
+So, you rather introduce an intermediate pose where you can safely turn the critical actuator (mostly the shoulder). This is not less expansing, but a more controlled way:
+
+<img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singularity configuration change.gif">
+
+
+Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell. One reason is the way how we compute *θ<sub>4</sub>=0*, and a numerical reason that singularities are kind of a black hole, the closer you get, the more you are sucked into imprecisions of floating numbers since you approach poles of the underlying functions.
 
 Continue reading with [Webserver](https://github.com/jochenalt/Walter/wiki/Webserver).
