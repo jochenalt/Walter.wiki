@@ -210,10 +210,14 @@ The correct solution is chosen by taking the one that differs the least from the
 What is with all the other equations from <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image040.png"/>? We could use them to invalidate some of the four solutions, but still there will remain a list of solutions we need to choose from. So, it does not really make sense to take this route.
 
 The selection algorithm is quite simple:
+
 1. consider only mechanically valid solutions, i.e. omit those that violate mechanical boundaries.
+
 2. Compute an angle-wise "*distance*" to the current position and take the solution with the least distance, i.e. take the solution with the least movement.
 
-The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like a turn of 180° happens. Another consequence is, that if you want to change the configuration, e.g. from elbow down to elbow up, the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
+The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like a turn of 180° happens. 
+
+Speaking of configurations: if you want to change the configuration of the bot, e.g. from elbow down to elbow up which includes turning the base by 180° the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
 
 <img width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configurations.png"/>
 
