@@ -226,7 +226,7 @@ First possibility to change configuration is to have a non-linear movement that 
 
 <img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
 
-So, you rather introduce an intermediate pose where you can safely move the critical actuator (mostly the shoulder). This is not less expansing, but more controlled:
+So, you rather introduce an intermediate pose where you can safely turn the critical actuator (mostly the shoulder). This is not less expansing, but a more controlled way:
 
 <img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singularity configuration change.gif">
 
