@@ -206,7 +206,25 @@ We are free to choose *θ<sub>3</sub>* and take the bot’s current angle *θ<su
  
 In the end, we get eight solutions by combining the possible pose configurations of  *θ<sub>0</sub>*(forward/backward), *θ<sub>1</sub>* and *θ<sub>2</sub>*(triangle flip), and *θ<sub>4</sub>*(hand orientation turn).
 
-The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles.
+The correct solution is chosen by taking the one that differs the least from the current bot’s joint angles. 
+What is with all the other equations from <img align="center" src="https://github.com/jochenalt/Walter/blob/master/docs/images/image040.png"/>? We could use them to invalidate some of the four solutions, but still there will remain a list of solutions we need to choose from. So, it does not really make sense to take this route.
+
+The selection algorithm is quite simple:
+1. consider only mechanically valid solutions, i.e. omit those that violate mechanical boundaries.
+2. Compute an angle-wise "*distance*" to the current position and take the solution with the least distance, i.e. take the solution with the least movement.
+
+The latter has the consequence that the pose will try to remain in one configuration and no sudden movements like turning for 180° happen. Another consequence is, that if you want to change the configuration, e.g. from elbow down to elbow up, the approach of having a linear movement from one pose to the other and interplating in between does not work anymore, since the poses are identical.
+
+<img align="center" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/different configuration.png"/>
+
+First possibility to change configuration is to have a non-linear movement that interpolates angle-wise resulting in a weired movement that would be really dangerous in a real world:
+<img align="center" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/angle-wise configuration change.gif">
+
+In real world you would rather go to a position where you can safely move the critical actuator (mostly the shoulder). This is not less expansing, but more controlled:
+
+<img align="center" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/videos/singualrity configuration change.gif">
+
+Thing is, that one has to go via a singularity (the upright position) which is normally avoided like hell.
 
 All this is implemented in [Kinematics.cpp](https://github.com/jochenalt/Walter/blob/master/code/WalterKinematics/src/Kinematics.cpp).
 
