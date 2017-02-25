@@ -29,14 +29,14 @@ Due to space limitations, it seems to be appropriate to use a servo for the grip
 
 <img width="500px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-gripper.png" >
 
-<img align="left" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_111144_cr.png" >
+<img align="left" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/gripper2.png" >
 
-<img align="right" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_105428.jpg" >
+<img align="right" width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/gripper1.jpg" >
 
 Assembly has to start from the top, not for mechanical reasons, but due to the cables that are all placed inside the robot going down from the gripper to the base.
 The gripper has bearings in all moving parts. The left gearwheel has the servo behind, mounted with the encloded servo disk. To increase stability, the hole over the servo screw is used for another bearing to lock this lever from both sides in its position.
 
-<img align="left" width="170px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/IMG_20170219_152759.png" >
+<img align="left" width="170px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/gripper3.png" >
 The servo's cable is going through the servo housing into the flange where the wrist will be placed.
 
 I'm still not really happy with the gripper. Although it works fine, the bulge containing the servo is really ugly. But, the space below the gripper is already occupied by the servo turning the wrist, unfortunately. I played with other design types, but always came back to this one due to its simplicity.
@@ -46,6 +46,10 @@ I'm still not really happy with the gripper. Although it works fine, the bulge c
 The wrist is also designed with the same servo. A small flange connects the wrist with the two halves of the gripper housing, the hole hides the cable of the gripper servo. Worth to mention is that the bearings of the wrist have a different size, since the servo looks through the inner hole of the bigger bearing. On the other side, in the middle of the smaller bearing there is the hole for the magnet used by the magnetic encoder of the forearm. The cable of both servos (gripper and wrist) is going through the wrist underneath the servo.
 
 <img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-wrist.png" >
+
+The gripper is held with on extra bearing only,  since the servo provides the second point to fix the z-axis of the gripper. It is mounted on the back of the wrist with four screws. <img align="left" width="100px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/wrist.png" >
+
+<img  width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/gripper-wrist1.png" >
 
 ## Forearm
 
