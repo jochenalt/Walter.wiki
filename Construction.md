@@ -47,9 +47,8 @@ The wrist is also designed with the same servo. A small flange connects the wris
 
 <img align width="800px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/cad-wrist.png" >
 
-The gripper is held with on extra bearing only,  since the servo provides the second point to fix the z-axis of the gripper. It is mounted on the back of the wrist with four screws. <img align="left" width="100px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/wrist.png" >
-
-<img  width="300px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/gripper-wrist1.png" >
+<img align="left" width="150px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/wrist.png" >The gripper is held with on extra bearing only,  since the servo provides the second point to fix the z-axis of the gripper. It is mounted on the back of the wrist with four screws. 
+<img  align="right" width="200px" src="https://github.com/jochenalt/Walter/blob/master/docs/images/gripper-wrist1.png" >
 
 ## Forearm
 
